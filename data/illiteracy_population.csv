@@ -1,0 +1,1148 @@
+entity,code,year,illiteracy_rate,literacy_rate
+Afghanistan,AFG,2011,69.0,31.0
+Afghanistan,AFG,2015,66.246155,33.75384
+Afghanistan,AFG,2021,63.0,37.0
+Albania,ALB,2001,1.0,99.0
+Albania,ALB,2008,4.0,96.0
+Albania,ALB,2011,3.0,97.0
+Albania,ALB,2012,3.0,97.0
+Albania,ALB,2017,1.1837692,98.81623
+Algeria,DZA,2002,30.0,70.0
+Algeria,DZA,2006,27.0,73.0
+Algeria,DZA,2008,25.0,75.0
+Angola,AGO,2001,33.0,67.0
+Angola,AGO,2014,34.0,66.0
+Angola,AGO,2015,33.764137,66.23586
+Antigua and Barbuda,ATG,2001,1.0,99.0
+Argentina,ARG,1991,4.0,96.0
+Argentina,ARG,2001,3.0,97.0
+Armenia,ARM,2001,1.0,99.0
+Armenia,ARM,2011,0.0,100.0
+Armenia,ARM,2016,0.0,100.0
+Armenia,ARM,2017,0.0,100.0
+Armenia,ARM,2020,0.0,100.0
+Armenia,ARM,2022,0.17500305,99.825
+Aruba,ABW,2000,3.0,97.0
+Aruba,ABW,2010,3.0,97.0
+Azerbaijan,AZE,1999,1.0,99.0
+Azerbaijan,AZE,2007,0.0,100.0
+Azerbaijan,AZE,2009,0.0,100.0
+Azerbaijan,AZE,2010,0.0,100.0
+Azerbaijan,AZE,2011,0.0,100.0
+Azerbaijan,AZE,2012,0.0,100.0
+Azerbaijan,AZE,2013,0.0,100.0
+Azerbaijan,AZE,2014,0.0,100.0
+Azerbaijan,AZE,2015,0.0,100.0
+Azerbaijan,AZE,2016,0.0,100.0
+Azerbaijan,AZE,2017,0.0,100.0
+Azerbaijan,AZE,2019,0.0,100.0
+Azerbaijan,AZE,2023,0.0,100.0
+Bahrain,BHR,1991,16.0,84.0
+Bahrain,BHR,2001,13.0,87.0
+Bahrain,BHR,2022,2.0,98.0
+Bahrain,BHR,2023,2.0,98.0
+Bangladesh,BGD,1991,65.0,35.0
+Bangladesh,BGD,2001,53.0,47.0
+Bangladesh,BGD,2011,41.0,59.0
+Bangladesh,BGD,2012,42.0,58.0
+Bangladesh,BGD,2013,39.0,61.0
+Bangladesh,BGD,2014,39.0,61.0
+Bangladesh,BGD,2015,35.0,65.0
+Bangladesh,BGD,2016,27.0,73.0
+Bangladesh,BGD,2017,27.0,73.0
+Bangladesh,BGD,2018,26.0,74.0
+Bangladesh,BGD,2019,25.0,75.0
+Bangladesh,BGD,2020,25.0,75.0
+Bangladesh,BGD,2021,24.0,76.0
+Bangladesh,BGD,2022,21.0,79.0
+Belarus,BLR,1999,0.0,100.0
+Belarus,BLR,2009,0.0,100.0
+Belarus,BLR,2019,0.0,100.0
+Belize,BLZ,1991,30.0,70.0
+Belize,BLZ,2015,9.0839615,90.91604
+Benin,BEN,1992,73.0,27.0
+Benin,BEN,2002,65.0,35.0
+Benin,BEN,2017,61.12879,38.87121
+Benin,BEN,2019,51.00172,48.99828
+Benin,BEN,2021,56.16583,43.83417
+Benin,BEN,2022,48.62123,51.37877
+Bhutan,BTN,2005,47.0,53.0
+Bhutan,BTN,2012,45.0,55.0
+Bhutan,BTN,2017,33.0,67.0
+Bolivia,BOL,1992,20.0,80.0
+Bolivia,BOL,2001,13.0,87.0
+Bolivia,BOL,2007,9.0,91.0
+Bolivia,BOL,2008,9.0,91.0
+Bolivia,BOL,2009,9.0,91.0
+Bolivia,BOL,2011,8.0,92.0
+Bolivia,BOL,2012,6.0,94.0
+Bolivia,BOL,2015,8.0,92.0
+Bolivia,BOL,2020,6.0,94.0
+Bosnia and Herzegovina,BIH,1991,11.0,89.0
+Bosnia and Herzegovina,BIH,2000,3.0,97.0
+Bosnia and Herzegovina,BIH,2013,3.0,97.0
+Botswana,BWA,1991,31.0,69.0
+Botswana,BWA,2003,19.0,81.0
+Brazil,BRA,2000,14.0,86.0
+Brazil,BRA,2004,11.0,89.0
+Brazil,BRA,2006,10.0,90.0
+Brazil,BRA,2007,10.0,90.0
+Brazil,BRA,2008,10.0,90.0
+Brazil,BRA,2009,10.0,90.0
+Brazil,BRA,2010,10.0,90.0
+Brazil,BRA,2011,9.0,91.0
+Brazil,BRA,2012,9.0,91.0
+Brazil,BRA,2013,9.0,91.0
+Brazil,BRA,2014,8.0,92.0
+Brazil,BRA,2015,8.0,92.0
+Brazil,BRA,2016,7.0,93.0
+Brazil,BRA,2017,7.0,93.0
+Brazil,BRA,2018,7.0,93.0
+Brunei,BRN,1991,12.0,88.0
+Brunei,BRN,2001,7.0,93.0
+Brunei,BRN,2011,4.0,96.0
+Bulgaria,BGR,2001,2.0,98.0
+Bulgaria,BGR,2011,2.0,98.0
+Burkina Faso,BFA,1991,86.0,14.0
+Burkina Faso,BFA,1996,87.0,13.0
+Burkina Faso,BFA,2003,78.0,22.0
+Burkina Faso,BFA,2005,76.0,24.0
+Burkina Faso,BFA,2006,78.0,22.0
+Burkina Faso,BFA,2007,72.0,28.0
+Burkina Faso,BFA,2014,65.0,35.0
+Burkina Faso,BFA,2018,61.0,39.0
+Burkina Faso,BFA,2019,70.0,30.0
+Burkina Faso,BFA,2021,63.03262,36.96738
+Burkina Faso,BFA,2022,59.07639,40.92361
+Burundi,BDI,1990,63.0,37.0
+Burundi,BDI,2000,41.0,59.0
+Burundi,BDI,2008,52.0,48.0
+Burundi,BDI,2014,38.0,62.0
+Burundi,BDI,2016,34.312263,65.68774
+Burundi,BDI,2017,32.0,68.0
+Cambodia,KHM,1998,33.0,67.0
+Cambodia,KHM,2004,26.0,74.0
+Cambodia,KHM,2008,23.0,77.0
+Cambodia,KHM,2009,24.0,76.0
+Cambodia,KHM,2014,22.0,78.0
+Cambodia,KHM,2015,19.0,81.0
+Cambodia,KHM,2021,28.072746,71.92725
+Cameroon,CMR,2000,32.0,68.0
+Cameroon,CMR,2007,29.0,71.0
+Cameroon,CMR,2010,29.0,71.0
+Cameroon,CMR,2018,27.452873,72.54713
+Cape Verde,CPV,1990,37.0,63.0
+Cape Verde,CPV,2012,15.0,85.0
+Cape Verde,CPV,2015,13.0,87.0
+Cayman Islands,CYM,2007,1.0,99.0
+Central African Republic,CAF,2000,49.0,51.0
+Central African Republic,CAF,2019,57.55721,42.44279
+Chad,TCD,1993,89.0,11.0
+Chad,TCD,2000,74.0,26.0
+Chad,TCD,2004,72.0,28.0
+Chad,TCD,2016,78.0,22.0
+Chad,TCD,2019,69.37208,30.62792
+Chile,CHL,1992,6.0,94.0
+Chile,CHL,2002,4.0,96.0
+Chile,CHL,2011,3.0,97.0
+Chile,CHL,2013,4.0,96.0
+Chile,CHL,2015,3.0,97.0
+Chile,CHL,2017,4.0,96.0
+China,CHN,1990,22.0,78.0
+China,CHN,2000,9.0,91.0
+China,CHN,2010,5.0,95.0
+China,CHN,2020,3.0,97.0
+Colombia,COL,1993,9.0,91.0
+Colombia,COL,1996,9.0,91.0
+Colombia,COL,2004,7.0,93.0
+Colombia,COL,2005,7.0,93.0
+Colombia,COL,2006,8.0,92.0
+Colombia,COL,2007,7.0,93.0
+Colombia,COL,2008,7.0,93.0
+Colombia,COL,2009,7.0,93.0
+Colombia,COL,2010,7.0,93.0
+Colombia,COL,2011,6.0,94.0
+Colombia,COL,2014,6.0,94.0
+Colombia,COL,2015,6.0,94.0
+Colombia,COL,2016,5.0,95.0
+Colombia,COL,2018,5.0,95.0
+Colombia,COL,2019,5.0,95.0
+Colombia,COL,2020,4.0,96.0
+Comoros,COM,2000,32.0,68.0
+Congo,COG,2005,24.0,76.0
+Costa Rica,CRI,2000,5.0,95.0
+Costa Rica,CRI,2011,3.0,97.0
+Cote d'Ivoire,CIV,1998,64.0,36.0
+Cote d'Ivoire,CIV,2000,51.0,49.0
+Cote d'Ivoire,CIV,2014,56.0,44.0
+Cote d'Ivoire,CIV,2016,49.96032,50.03968
+Cote d'Ivoire,CIV,2021,49.99936,50.00064
+Croatia,HRV,1991,3.0,97.0
+Croatia,HRV,2001,2.0,98.0
+Cuba,CUB,2002,0.0,100.0
+Cuba,CUB,2012,0.0,100.0
+Cuba,CUB,2019,2.3450928,97.65491
+Cyprus,CYP,1992,6.0,94.0
+Cyprus,CYP,2001,3.0,97.0
+Cyprus,CYP,2011,1.0,99.0
+Democratic Republic of Congo,COD,2001,33.0,67.0
+Democratic Republic of Congo,COD,2012,25.0,75.0
+Democratic Republic of Congo,COD,2016,23.0,77.0
+Democratic Republic of Congo,COD,2018,26.446968,73.55303
+Dominican Republic,DOM,2002,13.0,87.0
+Dominican Republic,DOM,2007,12.0,88.0
+Dominican Republic,DOM,2010,10.0,90.0
+Dominican Republic,DOM,2011,10.0,90.0
+Dominican Republic,DOM,2012,10.0,90.0
+Dominican Republic,DOM,2013,9.0,91.0
+Dominican Republic,DOM,2014,8.0,92.0
+Dominican Republic,DOM,2015,8.0,92.0
+Dominican Republic,DOM,2016,6.0,94.0
+East Asia and Pacific (WB),WB_EAP,1990,18.829239,81.17076
+East Asia and Pacific (WB),WB_EAP,1991,18.288834,81.71117
+East Asia and Pacific (WB),WB_EAP,1992,17.776428,82.22357
+East Asia and Pacific (WB),WB_EAP,1993,17.310158,82.68984
+East Asia and Pacific (WB),WB_EAP,1994,16.75531,83.24469
+East Asia and Pacific (WB),WB_EAP,1995,16.195702,83.8043
+East Asia and Pacific (WB),WB_EAP,1996,15.709953,84.29005
+East Asia and Pacific (WB),WB_EAP,1997,10.722511,89.27749
+East Asia and Pacific (WB),WB_EAP,1998,10.357094,89.64291
+East Asia and Pacific (WB),WB_EAP,1999,10.039719,89.96028
+East Asia and Pacific (WB),WB_EAP,2000,9.678146,90.32185
+East Asia and Pacific (WB),WB_EAP,2001,9.364357,90.63564
+East Asia and Pacific (WB),WB_EAP,2002,9.010178,90.98982
+East Asia and Pacific (WB),WB_EAP,2003,8.638557,91.36144
+East Asia and Pacific (WB),WB_EAP,2004,8.305519,91.69448
+East Asia and Pacific (WB),WB_EAP,2005,7.9703903,92.02961
+East Asia and Pacific (WB),WB_EAP,2006,7.6208115,92.37919
+East Asia and Pacific (WB),WB_EAP,2007,6.487503,93.5125
+East Asia and Pacific (WB),WB_EAP,2008,6.1838226,93.81618
+East Asia and Pacific (WB),WB_EAP,2009,5.914818,94.08518
+East Asia and Pacific (WB),WB_EAP,2010,5.7998276,94.20017
+East Asia and Pacific (WB),WB_EAP,2011,6.135399,93.8646
+East Asia and Pacific (WB),WB_EAP,2012,5.9049835,94.09502
+East Asia and Pacific (WB),WB_EAP,2013,5.793068,94.20693
+East Asia and Pacific (WB),WB_EAP,2014,5.2887573,94.71124
+East Asia and Pacific (WB),WB_EAP,2015,5.0720825,94.92792
+East Asia and Pacific (WB),WB_EAP,2016,4.868042,95.13196
+East Asia and Pacific (WB),WB_EAP,2017,4.6769485,95.32305
+East Asia and Pacific (WB),WB_EAP,2018,4.6305695,95.36943
+East Asia and Pacific (WB),WB_EAP,2019,4.193123,95.80688
+East Asia and Pacific (WB),WB_EAP,2020,3.9712982,96.0287
+East Asia and Pacific (WB),WB_EAP,2021,3.8350677,96.16493
+East Asia and Pacific (WB),WB_EAP,2022,3.6990738,96.30093
+East Asia and Pacific (WB),WB_EAP,2023,3.5695114,96.43049
+East Timor,TLS,2001,62.0,38.0
+East Timor,TLS,2007,49.0,51.0
+East Timor,TLS,2010,42.0,58.0
+East Timor,TLS,2016,34.22087,65.77913
+Ecuador,ECU,1990,12.0,88.0
+Ecuador,ECU,2001,9.0,91.0
+Ecuador,ECU,2007,8.0,92.0
+Ecuador,ECU,2008,8.0,92.0
+Ecuador,ECU,2009,8.0,92.0
+Ecuador,ECU,2010,8.0,92.0
+Ecuador,ECU,2011,8.0,92.0
+Ecuador,ECU,2012,8.0,92.0
+Ecuador,ECU,2013,7.0,93.0
+Ecuador,ECU,2014,6.0,94.0
+Ecuador,ECU,2015,6.0,94.0
+Ecuador,ECU,2016,6.0,94.0
+Ecuador,ECU,2017,7.0,93.0
+Ecuador,ECU,2020,6.0,94.0
+Ecuador,ECU,2021,6.0,94.0
+Ecuador,ECU,2022,6.0,94.0
+Egypt,EGY,1996,44.0,56.0
+Egypt,EGY,2005,33.0,67.0
+Egypt,EGY,2006,34.0,66.0
+Egypt,EGY,2010,28.0,72.0
+Egypt,EGY,2012,26.0,74.0
+Egypt,EGY,2013,28.0,72.0
+Egypt,EGY,2017,29.0,71.0
+El Salvador,SLV,1992,26.0,74.0
+El Salvador,SLV,2006,16.0,84.0
+El Salvador,SLV,2007,18.0,82.0
+El Salvador,SLV,2008,16.0,84.0
+El Salvador,SLV,2009,16.0,84.0
+El Salvador,SLV,2010,16.0,84.0
+El Salvador,SLV,2011,15.0,85.0
+El Salvador,SLV,2013,13.0,87.0
+El Salvador,SLV,2015,12.0,88.0
+El Salvador,SLV,2016,12.0,88.0
+El Salvador,SLV,2017,12.0,88.0
+El Salvador,SLV,2018,11.0,89.0
+El Salvador,SLV,2019,11.0,89.0
+El Salvador,SLV,2020,10.0,90.0
+El Salvador,SLV,2023,10.0,90.0
+Equatorial Guinea,GNQ,2000,12.0,88.0
+Eritrea,ERI,2002,47.0,53.0
+Eritrea,ERI,2008,35.0,65.0
+Estonia,EST,2000,0.0,100.0
+Estonia,EST,2011,0.0,100.0
+Eswatini,SWZ,2000,18.0,82.0
+Eswatini,SWZ,2022,9.252983,90.74702
+Ethiopia,ETH,1994,73.0,27.0
+Ethiopia,ETH,2004,64.0,36.0
+Ethiopia,ETH,2007,61.0,39.0
+Ethiopia,ETH,2016,52.50841,47.49159
+Europe and Central Asia (WB),WB_ECA,1994,4.061943,95.93806
+Europe and Central Asia (WB),WB_ECA,1995,3.9324188,96.06758
+Europe and Central Asia (WB),WB_ECA,1996,3.7786484,96.22135
+Europe and Central Asia (WB),WB_ECA,1997,3.6585999,96.3414
+Europe and Central Asia (WB),WB_ECA,1998,3.5137634,96.48624
+Europe and Central Asia (WB),WB_ECA,1999,3.407547,96.59245
+Europe and Central Asia (WB),WB_ECA,2000,3.3474808,96.65252
+Europe and Central Asia (WB),WB_ECA,2001,3.2472,96.7528
+Europe and Central Asia (WB),WB_ECA,2002,3.0888367,96.91116
+Europe and Central Asia (WB),WB_ECA,2003,2.9948273,97.00517
+Europe and Central Asia (WB),WB_ECA,2004,2.9087677,97.09123
+Europe and Central Asia (WB),WB_ECA,2005,2.789833,97.21017
+Europe and Central Asia (WB),WB_ECA,2006,2.7298431,97.27016
+Europe and Central Asia (WB),WB_ECA,2007,2.6482162,97.35178
+Europe and Central Asia (WB),WB_ECA,2008,2.5267563,97.47324
+Europe and Central Asia (WB),WB_ECA,2009,2.2692337,97.73077
+Europe and Central Asia (WB),WB_ECA,2010,2.1053467,97.89465
+Europe and Central Asia (WB),WB_ECA,2011,1.9648438,98.03516
+Europe and Central Asia (WB),WB_ECA,2012,1.8673401,98.13266
+Europe and Central Asia (WB),WB_ECA,2013,1.803772,98.19623
+Europe and Central Asia (WB),WB_ECA,2014,1.7612915,98.23871
+Europe and Central Asia (WB),WB_ECA,2015,1.7181473,98.28185
+Europe and Central Asia (WB),WB_ECA,2016,1.661087,98.33891
+Europe and Central Asia (WB),WB_ECA,2017,1.5820236,98.41798
+Europe and Central Asia (WB),WB_ECA,2018,1.4982071,98.50179
+Europe and Central Asia (WB),WB_ECA,2019,1.4359894,98.56401
+Europe and Central Asia (WB),WB_ECA,2020,1.3961716,98.60383
+Europe and Central Asia (WB),WB_ECA,2021,1.3537216,98.64628
+Europe and Central Asia (WB),WB_ECA,2022,1.3355789,98.66442
+Europe and Central Asia (WB),WB_ECA,2023,1.3112869,98.68871
+Gabon,GAB,1993,28.0,72.0
+Gabon,GAB,2021,11.141663,88.85834
+Gambia,GMB,2000,63.0,37.0
+Gambia,GMB,2015,49.0,51.0
+Gambia,GMB,2018,46.8398,53.1602
+Gambia,GMB,2021,48.3626,51.6374
+Georgia,GEO,2002,0.0,100.0
+Georgia,GEO,2014,0.0,100.0
+Georgia,GEO,2017,1.0,99.0
+Georgia,GEO,2018,0.34633636,99.65366
+Georgia,GEO,2022,0.0,100.0
+Georgia,GEO,2023,0.44452667,99.55547
+Ghana,GHA,2000,42.0,58.0
+Ghana,GHA,2010,29.0,71.0
+Ghana,GHA,2017,35.507607,64.49239
+Ghana,GHA,2021,23.51432,76.48568
+Greece,GRC,1991,7.0,93.0
+Greece,GRC,2001,4.0,96.0
+Greece,GRC,2009,6.0,94.0
+Guam,GUM,1990,1.0,99.0
+Guatemala,GTM,1994,36.0,64.0
+Guatemala,GTM,2002,31.0,69.0
+Guatemala,GTM,2012,22.0,78.0
+Guatemala,GTM,2013,23.0,77.0
+Guatemala,GTM,2014,19.0,81.0
+Guatemala,GTM,2015,19.804909,80.19509
+Guatemala,GTM,2018,19.0,81.0
+Guatemala,GTM,2022,16.968826,83.03117
+Guinea,GIN,1996,79.0,21.0
+Guinea,GIN,2003,70.0,30.0
+Guinea,GIN,2010,75.0,25.0
+Guinea,GIN,2014,68.0,32.0
+Guinea,GIN,2018,60.0,40.0
+Guinea-Bissau,GNB,2000,59.0,41.0
+Guinea-Bissau,GNB,2019,45.11768,54.88232
+Guinea-Bissau,GNB,2022,36.06587,63.93413
+Guyana,GUY,2020,14.361649,85.63835
+Haiti,HTI,2003,41.0,59.0
+Haiti,HTI,2017,31.990143,68.00986
+Honduras,HND,2001,20.0,80.0
+Honduras,HND,2007,16.0,84.0
+Honduras,HND,2010,15.0,85.0
+Honduras,HND,2011,15.0,85.0
+Honduras,HND,2012,15.0,85.0
+Honduras,HND,2013,15.0,85.0
+Honduras,HND,2014,13.0,87.0
+Honduras,HND,2015,12.0,88.0
+Honduras,HND,2016,11.0,89.0
+Honduras,HND,2018,13.0,87.0
+Honduras,HND,2019,11.0,89.0
+India,IND,1991,52.0,48.0
+India,IND,2001,39.0,61.0
+India,IND,2006,37.0,63.0
+India,IND,2011,31.0,69.0
+India,IND,2022,24.0,76.0
+India,IND,2023,18.0,82.0
+Indonesia,IDN,1990,18.0,82.0
+Indonesia,IDN,2004,10.0,90.0
+Indonesia,IDN,2006,8.0,92.0
+Indonesia,IDN,2008,8.0,92.0
+Indonesia,IDN,2009,7.0,93.0
+Indonesia,IDN,2011,7.0,93.0
+Indonesia,IDN,2014,5.0,95.0
+Indonesia,IDN,2015,5.0,95.0
+Indonesia,IDN,2016,5.0,95.0
+Indonesia,IDN,2018,4.0,96.0
+Indonesia,IDN,2020,4.0,96.0
+Iran,IRN,1991,34.0,66.0
+Iran,IRN,1996,27.0,73.0
+Iran,IRN,2002,23.0,77.0
+Iran,IRN,2005,18.0,82.0
+Iran,IRN,2006,18.0,82.0
+Iran,IRN,2008,17.0,83.0
+Iran,IRN,2012,16.0,84.0
+Iran,IRN,2013,15.0,85.0
+Iran,IRN,2014,15.0,85.0
+Iran,IRN,2016,14.0,86.0
+Iraq,IRQ,2000,26.0,74.0
+Iraq,IRQ,2012,23.0,77.0
+Iraq,IRQ,2014,18.0,82.0
+Iraq,IRQ,2016,17.0,83.0
+Iraq,IRQ,2017,14.0,86.0
+Italy,ITA,2001,2.0,98.0
+Italy,ITA,2011,1.0,99.0
+Italy,ITA,2019,1.0,99.0
+Jamaica,JAM,1999,20.0,80.0
+Jordan,JOR,2003,10.0,90.0
+Jordan,JOR,2005,9.0,91.0
+Jordan,JOR,2007,8.0,92.0
+Jordan,JOR,2010,7.0,93.0
+Jordan,JOR,2011,4.0,96.0
+Jordan,JOR,2012,2.0,98.0
+Jordan,JOR,2018,4.56855,95.43145
+Jordan,JOR,2023,5.0,95.0
+Kazakhstan,KAZ,1999,0.0,100.0
+Kazakhstan,KAZ,2009,0.0,100.0
+Kenya,KEN,2000,18.0,82.0
+Kiribati,KIR,2018,2.0402908,97.95971
+Kuwait,KWT,1995,22.0,78.0
+Kuwait,KWT,2005,7.0,93.0
+Kuwait,KWT,2006,7.0,93.0
+Kuwait,KWT,2007,6.0,94.0
+Kuwait,KWT,2008,6.0,94.0
+Kuwait,KWT,2010,6.0,94.0
+Kuwait,KWT,2012,4.0,96.0
+Kuwait,KWT,2013,4.0,96.0
+Kuwait,KWT,2015,4.0,96.0
+Kuwait,KWT,2017,4.0,96.0
+Kuwait,KWT,2018,4.0,96.0
+Kuwait,KWT,2020,4.0,96.0
+Kyrgyzstan,KGZ,1999,1.0,99.0
+Kyrgyzstan,KGZ,2009,1.0,99.0
+Laos,LAO,1995,40.0,60.0
+Laos,LAO,2000,30.0,70.0
+Laos,LAO,2001,31.0,69.0
+Laos,LAO,2005,27.0,73.0
+Laos,LAO,2015,15.0,85.0
+Latin America and Caribbean (WB),WB_LAC,1990,15.532127,84.46787
+Latin America and Caribbean (WB),WB_LAC,1991,14.933609,85.06639
+Latin America and Caribbean (WB),WB_LAC,1992,14.334457,85.66554
+Latin America and Caribbean (WB),WB_LAC,1993,13.745087,86.25491
+Latin America and Caribbean (WB),WB_LAC,1994,13.16674,86.83326
+Latin America and Caribbean (WB),WB_LAC,1995,12.5937805,87.40622
+Latin America and Caribbean (WB),WB_LAC,1996,12.220879,87.77912
+Latin America and Caribbean (WB),WB_LAC,1997,11.9555435,88.04446
+Latin America and Caribbean (WB),WB_LAC,1998,11.600967,88.39903
+Latin America and Caribbean (WB),WB_LAC,1999,11.283447,88.71655
+Latin America and Caribbean (WB),WB_LAC,2000,10.983337,89.01666
+Latin America and Caribbean (WB),WB_LAC,2001,10.824249,89.17575
+Latin America and Caribbean (WB),WB_LAC,2002,10.556938,89.44306
+Latin America and Caribbean (WB),WB_LAC,2003,9.9040985,90.0959
+Latin America and Caribbean (WB),WB_LAC,2004,9.627731,90.37227
+Latin America and Caribbean (WB),WB_LAC,2005,9.660591,90.33941
+Latin America and Caribbean (WB),WB_LAC,2006,9.457687,90.54231
+Latin America and Caribbean (WB),WB_LAC,2007,8.609367,91.39063
+Latin America and Caribbean (WB),WB_LAC,2008,8.310661,91.68934
+Latin America and Caribbean (WB),WB_LAC,2009,8.13533,91.86467
+Latin America and Caribbean (WB),WB_LAC,2010,8.2148285,91.78517
+Latin America and Caribbean (WB),WB_LAC,2011,7.50943,92.49057
+Latin America and Caribbean (WB),WB_LAC,2012,7.2005234,92.79948
+Latin America and Caribbean (WB),WB_LAC,2013,7.2159424,92.78406
+Latin America and Caribbean (WB),WB_LAC,2014,6.717949,93.28205
+Latin America and Caribbean (WB),WB_LAC,2015,6.573143,93.42686
+Latin America and Caribbean (WB),WB_LAC,2016,6.1316833,93.86832
+Latin America and Caribbean (WB),WB_LAC,2017,6.1005325,93.89947
+Latin America and Caribbean (WB),WB_LAC,2018,5.914093,94.08591
+Latin America and Caribbean (WB),WB_LAC,2019,5.7443314,94.25567
+Latin America and Caribbean (WB),WB_LAC,2020,5.6866913,94.31331
+Latin America and Caribbean (WB),WB_LAC,2021,5.50618,94.49382
+Latin America and Caribbean (WB),WB_LAC,2022,5.3530807,94.64692
+Latin America and Caribbean (WB),WB_LAC,2023,5.2099915,94.79001
+Latvia,LVA,2000,0.0,100.0
+Latvia,LVA,2011,0.0,100.0
+Lebanon,LBN,2007,10.0,90.0
+Lebanon,LBN,2009,9.0,91.0
+Lebanon,LBN,2018,7.0,93.0
+Lesotho,LSO,2000,14.0,86.0
+Lesotho,LSO,2006,34.0,66.0
+Lesotho,LSO,2016,3.0,97.0
+Lesotho,LSO,2018,13.759132,86.24087
+Lithuania,LTU,2001,0.0,100.0
+Lithuania,LTU,2011,0.0,100.0
+Low-income countries,OWID_LIC,1990,52.60835,47.39165
+Low-income countries,OWID_LIC,1991,52.3177,47.6823
+Low-income countries,OWID_LIC,1992,52.17815,47.82185
+Low-income countries,OWID_LIC,1993,51.96915,48.03085
+Low-income countries,OWID_LIC,1994,51.68891,48.31109
+Low-income countries,OWID_LIC,1995,51.324,48.676
+Low-income countries,OWID_LIC,1996,50.95733,49.04267
+Low-income countries,OWID_LIC,1997,50.26669,49.73331
+Low-income countries,OWID_LIC,1998,49.56981,50.43019
+Low-income countries,OWID_LIC,1999,49.02119,50.97881
+Low-income countries,OWID_LIC,2000,48.60134,51.39866
+Low-income countries,OWID_LIC,2001,47.95284,52.04716
+Low-income countries,OWID_LIC,2002,47.2836,52.7164
+Low-income countries,OWID_LIC,2003,46.88651,53.11349
+Low-income countries,OWID_LIC,2004,46.41802,53.58198
+Low-income countries,OWID_LIC,2005,46.00279,53.99721
+Low-income countries,OWID_LIC,2006,47.8201,52.1799
+Low-income countries,OWID_LIC,2007,46.58184,53.41816
+Low-income countries,OWID_LIC,2008,45.68599,54.31401
+Low-income countries,OWID_LIC,2009,45.17653,54.82347
+Low-income countries,OWID_LIC,2010,44.68027,55.31973
+Low-income countries,OWID_LIC,2011,42.64128,57.35872
+Low-income countries,OWID_LIC,2012,42.19119,57.80881
+Low-income countries,OWID_LIC,2013,41.34499,58.65501
+Low-income countries,OWID_LIC,2014,40.92917,59.07083
+Low-income countries,OWID_LIC,2015,40.25754,59.74246
+Low-income countries,OWID_LIC,2016,39.5733,60.4267
+Low-income countries,OWID_LIC,2017,38.51638,61.48362
+Low-income countries,OWID_LIC,2018,38.54596,61.45404
+Low-income countries,OWID_LIC,2019,38.47153,61.52847
+Low-income countries,OWID_LIC,2020,38.30996,61.69004
+Low-income countries,OWID_LIC,2021,37.81859,62.18141
+Low-income countries,OWID_LIC,2022,37.36754,62.63246
+Low-income countries,OWID_LIC,2023,36.96147,63.03853
+Lower-middle-income countries,OWID_LMC,1990,47.1931,52.8069
+Lower-middle-income countries,OWID_LMC,1991,46.48436,53.51564
+Lower-middle-income countries,OWID_LMC,1992,45.59515,54.40485
+Lower-middle-income countries,OWID_LMC,1993,44.73002,55.26998
+Lower-middle-income countries,OWID_LMC,1994,43.91726,56.08274
+Lower-middle-income countries,OWID_LMC,1995,43.14224,56.85776
+Lower-middle-income countries,OWID_LMC,1996,42.36563,57.63437
+Lower-middle-income countries,OWID_LMC,1997,41.58707,58.41293
+Lower-middle-income countries,OWID_LMC,1998,38.15115,61.84885
+Lower-middle-income countries,OWID_LMC,1999,37.40852,62.59148
+Lower-middle-income countries,OWID_LMC,2000,37.19769,62.80231
+Lower-middle-income countries,OWID_LMC,2001,36.47008,63.52992
+Lower-middle-income countries,OWID_LMC,2002,35.75167,64.24833
+Lower-middle-income countries,OWID_LMC,2003,34.705276,65.29472
+Lower-middle-income countries,OWID_LMC,2004,34.003128,65.99687
+Lower-middle-income countries,OWID_LMC,2005,34.21398,65.78602
+Lower-middle-income countries,OWID_LMC,2006,34.231483,65.76852
+Lower-middle-income countries,OWID_LMC,2007,33.70806,66.29194
+Lower-middle-income countries,OWID_LMC,2008,33.056282,66.94372
+Lower-middle-income countries,OWID_LMC,2009,32.36476,67.63524
+Lower-middle-income countries,OWID_LMC,2010,30.491669,69.50833
+Lower-middle-income countries,OWID_LMC,2011,30.19014,69.80986
+Lower-middle-income countries,OWID_LMC,2012,29.74424,70.25576
+Lower-middle-income countries,OWID_LMC,2013,28.8404,71.1596
+Lower-middle-income countries,OWID_LMC,2014,28.103127,71.89687
+Lower-middle-income countries,OWID_LMC,2015,27.015327,72.98467
+Lower-middle-income countries,OWID_LMC,2016,26.265999,73.734
+Lower-middle-income countries,OWID_LMC,2017,25.732887,74.26711
+Lower-middle-income countries,OWID_LMC,2018,24.926857,75.07314
+Lower-middle-income countries,OWID_LMC,2019,24.754494,75.24551
+Lower-middle-income countries,OWID_LMC,2020,24.119698,75.8803
+Lower-middle-income countries,OWID_LMC,2021,23.511772,76.48823
+Lower-middle-income countries,OWID_LMC,2022,22.917358,77.08264
+Lower-middle-income countries,OWID_LMC,2023,22.36818,77.63182
+Macao,MAC,2001,9.0,91.0
+Macao,MAC,2006,7.0,93.0
+Macao,MAC,2011,4.0,96.0
+Macao,MAC,2016,3.0,97.0
+Madagascar,MDG,2000,29.0,71.0
+Madagascar,MDG,2005,41.0,59.0
+Madagascar,MDG,2012,28.0,72.0
+Madagascar,MDG,2018,23.0,77.0
+Madagascar,MDG,2021,25.313858,74.68614
+Malawi,MWI,1998,36.0,64.0
+Malawi,MWI,2020,29.847733,70.15227
+Malaysia,MYS,1991,17.0,83.0
+Malaysia,MYS,2000,11.0,89.0
+Malaysia,MYS,2010,7.0,93.0
+Malaysia,MYS,2016,5.0,95.0
+Malaysia,MYS,2017,5.0,95.0
+Malaysia,MYS,2018,5.0,95.0
+Malaysia,MYS,2019,5.0,95.0
+Malaysia,MYS,2022,4.0,96.0
+Maldives,MDV,1990,4.0,96.0
+Maldives,MDV,1995,4.0,96.0
+Maldives,MDV,2000,4.0,96.0
+Maldives,MDV,2006,2.0,98.0
+Maldives,MDV,2014,1.0,99.0
+Maldives,MDV,2016,2.0,98.0
+Maldives,MDV,2017,5.4944916,94.50551
+Maldives,MDV,2019,1.7881393,98.21186
+Mali,MLI,1998,81.0,19.0
+Mali,MLI,2003,76.0,24.0
+Mali,MLI,2006,74.0,26.0
+Mali,MLI,2010,69.0,31.0
+Mali,MLI,2011,69.0,31.0
+Mali,MLI,2015,67.0,33.0
+Mali,MLI,2018,65.0,35.0
+Malta,MLT,1995,12.0,88.0
+Malta,MLT,2005,8.0,92.0
+Malta,MLT,2011,7.0,93.0
+Marshall Islands,MHL,2011,2.0,98.0
+Mauritania,MRT,2000,49.0,51.0
+Mauritania,MRT,2013,38.0,62.0
+Mauritania,MRT,2015,34.887978,65.11202
+Mauritania,MRT,2020,40.47034,59.52966
+Mauritius,MUS,1990,20.0,80.0
+Mauritius,MUS,2000,16.0,84.0
+Mauritius,MUS,2011,11.0,89.0
+Mauritius,MUS,2012,8.0,92.0
+Mauritius,MUS,2013,9.0,91.0
+Mauritius,MUS,2014,8.0,92.0
+Mauritius,MUS,2015,7.0,93.0
+Mauritius,MUS,2016,7.0,93.0
+Mexico,MEX,1990,12.0,88.0
+Mexico,MEX,2000,9.0,91.0
+Mexico,MEX,2002,10.0,90.0
+Mexico,MEX,2004,9.0,91.0
+Mexico,MEX,2005,8.0,92.0
+Mexico,MEX,2006,8.0,92.0
+Mexico,MEX,2007,7.0,93.0
+Mexico,MEX,2008,7.0,93.0
+Mexico,MEX,2009,7.0,93.0
+Mexico,MEX,2010,7.0,93.0
+Mexico,MEX,2011,6.0,94.0
+Mexico,MEX,2012,6.0,94.0
+Mexico,MEX,2013,6.0,94.0
+Mexico,MEX,2014,5.0,95.0
+Mexico,MEX,2015,6.0,94.0
+Mexico,MEX,2016,5.0,95.0
+Mexico,MEX,2017,5.0,95.0
+Mexico,MEX,2018,5.0,95.0
+Mexico,MEX,2020,5.0,95.0
+Moldova,MDA,2000,3.0,97.0
+Moldova,MDA,2014,1.0,99.0
+Mongolia,MNG,2000,2.0,98.0
+Mongolia,MNG,2010,2.0,98.0
+Mongolia,MNG,2018,3.103653,96.89635
+Mongolia,MNG,2020,1.0,99.0
+Mongolia,MNG,2022,1.2737808,98.72622
+Montenegro,MNE,1991,7.0,93.0
+Montenegro,MNE,2003,2.0,98.0
+Montenegro,MNE,2011,2.0,98.0
+Montenegro,MNE,2018,1.4655991,98.5344
+Morocco,MAR,1994,58.0,42.0
+Morocco,MAR,2004,48.0,52.0
+Morocco,MAR,2008,45.0,55.0
+Morocco,MAR,2009,44.0,56.0
+Morocco,MAR,2011,33.0,67.0
+Morocco,MAR,2012,31.0,69.0
+Morocco,MAR,2014,24.0,76.0
+Mozambique,MOZ,1997,61.0,39.0
+Mozambique,MOZ,2003,52.0,48.0
+Mozambique,MOZ,2009,49.0,51.0
+Mozambique,MOZ,2015,44.0,56.0
+Mozambique,MOZ,2017,39.0,61.0
+Mozambique,MOZ,2020,40.0,60.0
+Myanmar,MMR,2000,10.0,90.0
+Myanmar,MMR,2014,10.0,90.0
+Myanmar,MMR,2019,11.0,89.0
+Namibia,NAM,1991,24.0,76.0
+Namibia,NAM,2001,15.0,85.0
+Namibia,NAM,2011,12.0,88.0
+Nauru,NRU,2023,3.4134598,96.58654
+Nepal,NPL,1991,67.0,33.0
+Nepal,NPL,2001,51.0,49.0
+Nepal,NPL,2011,40.0,60.0
+Nepal,NPL,2016,34.498993,65.50101
+Nepal,NPL,2019,31.287498,68.7125
+New Caledonia,NCL,1996,4.0,96.0
+Nicaragua,NIC,2001,23.0,77.0
+Nicaragua,NIC,2005,22.0,78.0
+Niger,NER,2001,86.0,14.0
+Niger,NER,2005,71.0,29.0
+Niger,NER,2012,69.0,31.0
+Niger,NER,2018,66.952545,33.04745
+Niger,NER,2022,64.39029,35.60971
+Nigeria,NGA,1991,45.0,55.0
+Nigeria,NGA,2003,45.0,55.0
+Nigeria,NGA,2006,30.0,70.0
+Nigeria,NGA,2016,41.77866,58.22134
+Nigeria,NGA,2021,36.84446,63.15554
+North America (WB),WB_NA,2003,1.3800812,98.61992
+North America (WB),WB_NA,2004,1.3684387,98.63156
+North America (WB),WB_NA,2005,1.3576279,98.64237
+North America (WB),WB_NA,2006,1.3430481,98.65695
+North America (WB),WB_NA,2007,1.3335724,98.66643
+North America (WB),WB_NA,2008,1.3134232,98.68658
+North America (WB),WB_NA,2017,1.246521,98.75348
+North America (WB),WB_NA,2018,1.2402115,98.75979
+North America (WB),WB_NA,2019,1.2348328,98.76517
+North America (WB),WB_NA,2020,1.2297134,98.77029
+North America (WB),WB_NA,2021,1.2228317,98.77717
+North America (WB),WB_NA,2022,1.2205887,98.77941
+North Korea,PRK,2008,0.0,100.0
+North Macedonia,MKD,1994,6.0,94.0
+North Macedonia,MKD,2002,4.0,96.0
+Oman,OMN,2003,34.0,66.0
+Oman,OMN,2008,13.0,87.0
+Oman,OMN,2010,13.0,87.0
+Oman,OMN,2015,7.0,93.0
+Oman,OMN,2017,4.0,96.0
+Oman,OMN,2018,4.0,96.0
+Oman,OMN,2020,3.0,97.0
+Oman,OMN,2022,3.0,97.0
+Pakistan,PAK,1998,57.0,43.0
+Pakistan,PAK,2005,50.0,50.0
+Pakistan,PAK,2006,46.0,54.0
+Pakistan,PAK,2007,48.0,52.0
+Pakistan,PAK,2008,44.0,56.0
+Pakistan,PAK,2009,45.0,55.0
+Pakistan,PAK,2010,45.0,55.0
+Pakistan,PAK,2011,45.0,55.0
+Pakistan,PAK,2012,43.0,57.0
+Pakistan,PAK,2013,44.0,56.0
+Pakistan,PAK,2014,43.0,57.0
+Pakistan,PAK,2017,41.0,59.0
+Pakistan,PAK,2018,43.0,57.0
+Pakistan,PAK,2019,42.0,58.0
+Pakistan,PAK,2021,41.1439,58.8561
+Palau,PLW,2013,0.0,100.0
+Palau,PLW,2015,3.0,97.0
+Palestine,PSE,1997,14.0,86.0
+Palestine,PSE,2004,8.0,92.0
+Palestine,PSE,2006,7.0,93.0
+Palestine,PSE,2007,6.0,94.0
+Palestine,PSE,2008,6.0,94.0
+Palestine,PSE,2009,6.0,94.0
+Palestine,PSE,2010,5.0,95.0
+Palestine,PSE,2011,5.0,95.0
+Palestine,PSE,2012,4.0,96.0
+Palestine,PSE,2013,4.0,96.0
+Palestine,PSE,2014,4.0,96.0
+Palestine,PSE,2015,4.0,96.0
+Palestine,PSE,2016,3.0,97.0
+Palestine,PSE,2017,3.0,97.0
+Palestine,PSE,2018,3.0,97.0
+Palestine,PSE,2019,3.0,97.0
+Palestine,PSE,2020,2.0,98.0
+Palestine,PSE,2022,2.0,98.0
+Panama,PAN,1990,11.0,89.0
+Panama,PAN,2000,8.0,92.0
+Panama,PAN,2010,6.0,94.0
+Panama,PAN,2018,5.0,95.0
+Panama,PAN,2019,4.0,96.0
+Papua New Guinea,PNG,2000,43.0,57.0
+Papua New Guinea,PNG,2017,29.936317,70.06368
+Paraguay,PRY,1992,10.0,90.0
+Paraguay,PRY,2007,5.0,95.0
+Paraguay,PRY,2008,7.0,93.0
+Paraguay,PRY,2009,6.0,94.0
+Paraguay,PRY,2010,6.0,94.0
+Paraguay,PRY,2012,6.0,94.0
+Paraguay,PRY,2013,5.0,95.0
+Paraguay,PRY,2014,5.0,95.0
+Paraguay,PRY,2015,4.0,96.0
+Paraguay,PRY,2016,5.0,95.0
+Paraguay,PRY,2018,6.0,94.0
+Paraguay,PRY,2019,7.0,93.0
+Paraguay,PRY,2020,5.0,95.0
+Peru,PER,1993,13.0,87.0
+Peru,PER,2004,12.0,88.0
+Peru,PER,2005,12.0,88.0
+Peru,PER,2006,11.0,89.0
+Peru,PER,2007,10.0,90.0
+Peru,PER,2012,6.0,94.0
+Peru,PER,2014,6.0,94.0
+Peru,PER,2015,6.0,94.0
+Peru,PER,2016,6.0,94.0
+Peru,PER,2017,6.0,94.0
+Peru,PER,2018,6.0,94.0
+Peru,PER,2020,6.0,94.0
+Philippines,PHL,1990,6.0,94.0
+Philippines,PHL,1994,6.0,94.0
+Philippines,PHL,2000,7.0,93.0
+Philippines,PHL,2003,7.0,93.0
+Philippines,PHL,2008,5.0,95.0
+Philippines,PHL,2013,4.0,96.0
+Philippines,PHL,2015,2.0,98.0
+Philippines,PHL,2019,4.0,96.0
+Philippines,PHL,2020,2.0,98.0
+Portugal,PRT,1991,12.0,88.0
+Portugal,PRT,2011,6.0,94.0
+Puerto Rico,PRI,1990,10.0,90.0
+Puerto Rico,PRI,2010,8.0,92.0
+Puerto Rico,PRI,2017,8.0,92.0
+Qatar,QAT,1997,17.0,83.0
+Qatar,QAT,2004,11.0,89.0
+Qatar,QAT,2007,7.0,93.0
+Qatar,QAT,2008,6.0,94.0
+Qatar,QAT,2009,5.0,95.0
+Qatar,QAT,2010,4.0,96.0
+Qatar,QAT,2011,4.0,96.0
+Qatar,QAT,2012,3.0,97.0
+Qatar,QAT,2013,3.0,97.0
+Qatar,QAT,2014,2.0,98.0
+Romania,ROU,1992,3.0,97.0
+Romania,ROU,2002,3.0,97.0
+Romania,ROU,2011,1.0,99.0
+Romania,ROU,2021,1.0,99.0
+Russia,RUS,2002,1.0,99.0
+Russia,RUS,2010,0.0,100.0
+Russia,RUS,2021,0.0,100.0
+Rwanda,RWA,1991,42.0,58.0
+Rwanda,RWA,2000,35.0,65.0
+Rwanda,RWA,2012,32.0,68.0
+Rwanda,RWA,2014,29.0,71.0
+Rwanda,RWA,2018,27.0,73.0
+Rwanda,RWA,2020,19.949142,80.05086
+Rwanda,RWA,2022,21.0,79.0
+Saint Helena,SHN,1998,3.0,97.0
+Samoa,WSM,1991,2.0,98.0
+Samoa,WSM,2011,1.0,99.0
+Samoa,WSM,2016,1.0,99.0
+Samoa,WSM,2019,2.0097427,97.99026
+San Marino,SMR,2022,0.0,100.0
+Sao Tome and Principe,STP,1991,27.0,73.0
+Sao Tome and Principe,STP,2001,15.0,85.0
+Sao Tome and Principe,STP,2012,10.0,90.0
+Sao Tome and Principe,STP,2019,12.561539,87.43846
+Saudi Arabia,SAU,1992,29.0,71.0
+Saudi Arabia,SAU,2000,21.0,79.0
+Saudi Arabia,SAU,2004,17.0,83.0
+Saudi Arabia,SAU,2013,6.0,94.0
+Saudi Arabia,SAU,2017,5.0,95.0
+Saudi Arabia,SAU,2020,2.0,98.0
+Senegal,SEN,2002,61.0,39.0
+Senegal,SEN,2006,58.0,42.0
+Senegal,SEN,2009,52.0,48.0
+Senegal,SEN,2011,48.0,52.0
+Senegal,SEN,2013,56.0,44.0
+Senegal,SEN,2015,56.40727,43.59273
+Senegal,SEN,2016,53.90036,46.09964
+Senegal,SEN,2017,48.0,52.0
+Senegal,SEN,2018,53.39409,46.60591
+Senegal,SEN,2019,53.16633,46.83367
+Senegal,SEN,2023,49.64418,50.35582
+Serbia,SRB,2003,4.0,96.0
+Serbia,SRB,2011,2.0,98.0
+Serbia,SRB,2016,1.0,99.0
+Serbia,SRB,2019,1.0,99.0
+Seychelles,SYC,1994,12.0,88.0
+Seychelles,SYC,2002,8.0,92.0
+Seychelles,SYC,2010,6.0,94.0
+Sierra Leone,SLE,2004,65.0,35.0
+Sierra Leone,SLE,2017,55.16682,44.83318
+Sierra Leone,SLE,2019,56.42222,43.57778
+Singapore,SGP,1990,11.0,89.0
+Singapore,SGP,2000,7.0,93.0
+Singapore,SGP,2010,4.0,96.0
+Singapore,SGP,2011,4.0,96.0
+Singapore,SGP,2012,4.0,96.0
+Singapore,SGP,2013,3.0,97.0
+Singapore,SGP,2014,3.0,97.0
+Singapore,SGP,2015,3.0,97.0
+Singapore,SGP,2016,3.0,97.0
+Singapore,SGP,2017,3.0,97.0
+Singapore,SGP,2018,3.0,97.0
+Singapore,SGP,2019,3.0,97.0
+Singapore,SGP,2020,3.0,97.0
+Singapore,SGP,2021,2.0,98.0
+Slovenia,SVN,1991,0.0,100.0
+Solomon Islands,SLB,1999,23.0,77.0
+Somalia,SOM,2022,46.0,54.0
+South Africa,ZAF,1996,18.0,82.0
+South Africa,ZAF,2007,11.0,89.0
+South Africa,ZAF,2009,7.0,93.0
+South Africa,ZAF,2010,7.0,93.0
+South Africa,ZAF,2011,7.0,93.0
+South Africa,ZAF,2012,6.0,94.0
+South Africa,ZAF,2014,6.0,94.0
+South Africa,ZAF,2015,6.0,94.0
+South Africa,ZAF,2016,8.262756,91.73724
+South Africa,ZAF,2017,13.0,87.0
+South Africa,ZAF,2019,5.0,95.0
+South Africa,ZAF,2021,10.0,90.0
+South Asia (WB),WB_SA,1990,54.64079,45.35921
+South Asia (WB),WB_SA,1991,53.91436,46.08564
+South Asia (WB),WB_SA,1992,52.91367,47.08633
+South Asia (WB),WB_SA,1993,51.91854,48.08146
+South Asia (WB),WB_SA,1994,51.15062,48.84938
+South Asia (WB),WB_SA,1995,50.35951,49.64049
+South Asia (WB),WB_SA,1996,49.5508,50.4492
+South Asia (WB),WB_SA,1997,48.73983,51.26017
+South Asia (WB),WB_SA,1998,43.92044,56.07956
+South Asia (WB),WB_SA,1999,43.12369,56.87631
+South Asia (WB),WB_SA,2000,42.34942,57.65058
+South Asia (WB),WB_SA,2001,41.58694,58.41306
+South Asia (WB),WB_SA,2002,40.79687,59.20313
+South Asia (WB),WB_SA,2003,39.90422,60.09578
+South Asia (WB),WB_SA,2004,39.12383,60.87617
+South Asia (WB),WB_SA,2005,39.32633,60.67367
+South Asia (WB),WB_SA,2006,39.15124,60.84876
+South Asia (WB),WB_SA,2007,38.31608,61.68392
+South Asia (WB),WB_SA,2008,37.4037,62.5963
+South Asia (WB),WB_SA,2009,36.54199,63.45801
+South Asia (WB),WB_SA,2010,33.97104,66.02896
+South Asia (WB),WB_SA,2011,33.37014,66.62986
+South Asia (WB),WB_SA,2012,33.32341,66.67659
+South Asia (WB),WB_SA,2013,32.294243,67.70576
+South Asia (WB),WB_SA,2014,31.544838,68.45516
+South Asia (WB),WB_SA,2015,30.21785,69.78215
+South Asia (WB),WB_SA,2016,28.894218,71.10578
+South Asia (WB),WB_SA,2017,28.332169,71.66783
+South Asia (WB),WB_SA,2018,27.807938,72.19206
+South Asia (WB),WB_SA,2019,28.033974,71.96603
+South Asia (WB),WB_SA,2020,27.31681,72.68319
+South Asia (WB),WB_SA,2021,26.520988,73.47901
+South Asia (WB),WB_SA,2022,25.734734,74.26527
+South Asia (WB),WB_SA,2023,24.99115,75.00885
+South Korea,KOR,2008,2.0,98.0
+South Sudan,SSD,2008,73.0,27.0
+Spain,ESP,1991,4.0,96.0
+Spain,ESP,2004,3.0,97.0
+Spain,ESP,2005,2.0,98.0
+Spain,ESP,2006,2.0,98.0
+Spain,ESP,2007,2.0,98.0
+Spain,ESP,2008,2.0,98.0
+Spain,ESP,2009,2.0,98.0
+Spain,ESP,2010,2.0,98.0
+Spain,ESP,2011,2.0,98.0
+Spain,ESP,2012,2.0,98.0
+Spain,ESP,2013,2.0,98.0
+Spain,ESP,2014,2.0,98.0
+Spain,ESP,2015,2.0,98.0
+Spain,ESP,2016,2.0,98.0
+Spain,ESP,2018,2.0,98.0
+Spain,ESP,2020,1.0,99.0
+Spain,ESP,2021,0.0,100.0
+Sri Lanka,LKA,2001,9.0,91.0
+Sri Lanka,LKA,2006,9.0,91.0
+Sri Lanka,LKA,2008,9.0,91.0
+Sri Lanka,LKA,2010,9.0,91.0
+Sri Lanka,LKA,2016,8.0,92.0
+Sri Lanka,LKA,2017,8.0,92.0
+Sri Lanka,LKA,2018,8.0,92.0
+Sri Lanka,LKA,2019,8.0,92.0
+Sri Lanka,LKA,2020,8.0,92.0
+Sri Lanka,LKA,2021,8.0,92.0
+Sri Lanka,LKA,2022,8.0,92.0
+Sri Lanka,LKA,2023,7.0,93.0
+Sub-Saharan Africa (WB),WB_SSA,1990,47.69314,52.30686
+Sub-Saharan Africa (WB),WB_SSA,1991,47.34836,52.65164
+Sub-Saharan Africa (WB),WB_SSA,1992,46.87456,53.12544
+Sub-Saharan Africa (WB),WB_SSA,1993,46.2932,53.7068
+Sub-Saharan Africa (WB),WB_SSA,1994,45.69079,54.30921
+Sub-Saharan Africa (WB),WB_SSA,1995,45.27845,54.72155
+Sub-Saharan Africa (WB),WB_SSA,1996,44.62188,55.37812
+Sub-Saharan Africa (WB),WB_SSA,1997,43.78176,56.21824
+Sub-Saharan Africa (WB),WB_SSA,1998,43.10839,56.89161
+Sub-Saharan Africa (WB),WB_SSA,1999,42.25474,57.74526
+Sub-Saharan Africa (WB),WB_SSA,2000,43.37245,56.62755
+Sub-Saharan Africa (WB),WB_SSA,2001,42.59986,57.40014
+Sub-Saharan Africa (WB),WB_SSA,2002,41.88409,58.11591
+Sub-Saharan Africa (WB),WB_SSA,2003,41.3541,58.6459
+Sub-Saharan Africa (WB),WB_SSA,2004,40.66668,59.33332
+Sub-Saharan Africa (WB),WB_SSA,2005,40.94321,59.05679
+Sub-Saharan Africa (WB),WB_SSA,2006,41.83189,58.16811
+Sub-Saharan Africa (WB),WB_SSA,2007,42.03662,57.96338
+Sub-Saharan Africa (WB),WB_SSA,2008,41.71435,58.28565
+Sub-Saharan Africa (WB),WB_SSA,2009,41.24289,58.75711
+Sub-Saharan Africa (WB),WB_SSA,2010,40.56746,59.43254
+Sub-Saharan Africa (WB),WB_SSA,2011,39.08286,60.91714
+Sub-Saharan Africa (WB),WB_SSA,2012,37.85399,62.14601
+Sub-Saharan Africa (WB),WB_SSA,2013,37.00359,62.99641
+Sub-Saharan Africa (WB),WB_SSA,2014,36.31276,63.68724
+Sub-Saharan Africa (WB),WB_SSA,2015,35.712486,64.28751
+Sub-Saharan Africa (WB),WB_SSA,2016,35.121742,64.87826
+Sub-Saharan Africa (WB),WB_SSA,2017,34.7697,65.2303
+Sub-Saharan Africa (WB),WB_SSA,2018,33.183434,66.81657
+Sub-Saharan Africa (WB),WB_SSA,2019,32.55835,67.44165
+Sub-Saharan Africa (WB),WB_SSA,2020,32.376213,67.62379
+Sub-Saharan Africa (WB),WB_SSA,2021,32.384323,67.61568
+Sub-Saharan Africa (WB),WB_SSA,2022,32.06427,67.93573
+Sub-Saharan Africa (WB),WB_SSA,2023,31.803757,68.19624
+Sudan,SDN,2000,39.0,61.0
+Sudan,SDN,2008,46.0,54.0
+Suriname,SUR,2004,10.0,90.0
+Suriname,SUR,2008,5.0,95.0
+Suriname,SUR,2010,5.0,95.0
+Suriname,SUR,2012,7.0,93.0
+Syria,SYR,2002,17.0,83.0
+Syria,SYR,2004,19.0,81.0
+Syria,SYR,2021,6.0,94.0
+Tajikistan,TJK,2000,1.0,99.0
+Tanzania,TZA,2002,31.0,69.0
+Tanzania,TZA,2012,22.0,78.0
+Tanzania,TZA,2015,22.0,78.0
+Thailand,THA,2000,7.0,93.0
+Thailand,THA,2005,6.0,94.0
+Thailand,THA,2010,4.0,96.0
+Thailand,THA,2013,6.0,94.0
+Thailand,THA,2015,7.0,93.0
+Thailand,THA,2016,8.0186,91.9814
+Thailand,THA,2018,6.0,94.0
+Thailand,THA,2019,8.73085,91.26915
+Thailand,THA,2022,8.900131,91.09987
+Togo,TGO,2000,47.0,53.0
+Togo,TGO,2006,43.0,57.0
+Togo,TGO,2009,43.0,57.0
+Togo,TGO,2011,40.0,60.0
+Togo,TGO,2015,36.0,64.0
+Togo,TGO,2019,33.0,67.0
+Togo,TGO,2022,27.404114,72.59589
+Tonga,TON,1996,1.0,99.0
+Tonga,TON,2006,1.0,99.0
+Tonga,TON,2011,1.0,99.0
+Tonga,TON,2016,3.0,97.0
+Tonga,TON,2019,8.9483795,91.05162
+Trinidad and Tobago,TTO,1990,3.0,97.0
+Tunisia,TUN,2004,26.0,74.0
+Tunisia,TUN,2007,23.0,77.0
+Tunisia,TUN,2008,22.0,78.0
+Tunisia,TUN,2010,21.0,79.0
+Tunisia,TUN,2011,20.0,80.0
+Tunisia,TUN,2012,20.0,80.0
+Tunisia,TUN,2014,21.0,79.0
+Tunisia,TUN,2018,20.524887,79.47511
+Tunisia,TUN,2019,19.0,81.0
+Tunisia,TUN,2021,16.317368,83.68263
+Tunisia,TUN,2023,13.753181,86.24682
+Turkey,TUR,1990,21.0,79.0
+Turkey,TUR,2004,13.0,87.0
+Turkey,TUR,2005,12.0,88.0
+Turkey,TUR,2006,12.0,88.0
+Turkey,TUR,2007,11.0,89.0
+Turkey,TUR,2009,9.0,91.0
+Turkey,TUR,2010,7.0,93.0
+Turkey,TUR,2011,6.0,94.0
+Turkey,TUR,2012,5.0,95.0
+Turkey,TUR,2013,5.0,95.0
+Turkey,TUR,2014,5.0,95.0
+Turkey,TUR,2015,4.0,96.0
+Turkey,TUR,2016,4.0,96.0
+Turkey,TUR,2017,4.0,96.0
+Turkey,TUR,2019,3.0,97.0
+Turkey,TUR,2021,3.0,97.0
+Turkmenistan,TKM,1995,1.0,99.0
+Uganda,UGA,1991,44.0,56.0
+Uganda,UGA,2002,32.0,68.0
+Uganda,UGA,2006,29.0,71.0
+Uganda,UGA,2010,27.0,73.0
+Uganda,UGA,2012,30.0,70.0
+Uganda,UGA,2016,30.898682,69.10132
+Ukraine,UKR,2001,1.0,99.0
+United Arab Emirates,ARE,2005,10.0,90.0
+United Arab Emirates,ARE,2019,2.0,98.0
+United Arab Emirates,ARE,2021,2.0,98.0
+United Arab Emirates,ARE,2022,2.0,98.0
+United Arab Emirates,ARE,2023,2.0,98.0
+Upper-middle-income countries,OWID_UMC,1990,18.958862,81.04114
+Upper-middle-income countries,OWID_UMC,1991,18.41349,81.58651
+Upper-middle-income countries,OWID_UMC,1992,17.842422,82.15758
+Upper-middle-income countries,OWID_UMC,1993,17.302101,82.6979
+Upper-middle-income countries,OWID_UMC,1994,16.768578,83.23142
+Upper-middle-income countries,OWID_UMC,1995,16.198761,83.80124
+Upper-middle-income countries,OWID_UMC,1996,15.687309,84.31269
+Upper-middle-income countries,OWID_UMC,1997,11.283203,88.7168
+Upper-middle-income countries,OWID_UMC,1998,10.882301,89.1177
+Upper-middle-income countries,OWID_UMC,1999,10.523552,89.47645
+Upper-middle-income countries,OWID_UMC,2000,10.123329,89.87667
+Upper-middle-income countries,OWID_UMC,2001,9.803581,90.19642
+Upper-middle-income countries,OWID_UMC,2002,9.458611,90.54139
+Upper-middle-income countries,OWID_UMC,2003,9.018173,90.98183
+Upper-middle-income countries,OWID_UMC,2004,8.6763,91.3237
+Upper-middle-income countries,OWID_UMC,2005,8.41584,91.58416
+Upper-middle-income countries,OWID_UMC,2006,8.131828,91.86817
+Upper-middle-income countries,OWID_UMC,2007,7.122711,92.87729
+Upper-middle-income countries,OWID_UMC,2008,6.691139,93.30886
+Upper-middle-income countries,OWID_UMC,2009,6.5949707,93.40503
+Upper-middle-income countries,OWID_UMC,2010,6.390808,93.60919
+Upper-middle-income countries,OWID_UMC,2011,6.249893,93.75011
+Upper-middle-income countries,OWID_UMC,2012,6.0026093,93.99739
+Upper-middle-income countries,OWID_UMC,2013,5.9348373,94.06516
+Upper-middle-income countries,OWID_UMC,2014,5.5831604,94.41684
+Upper-middle-income countries,OWID_UMC,2015,5.4606476,94.53935
+Upper-middle-income countries,OWID_UMC,2016,5.238838,94.76116
+Upper-middle-income countries,OWID_UMC,2017,5.2283173,94.77168
+Upper-middle-income countries,OWID_UMC,2018,5.0739822,94.92602
+Upper-middle-income countries,OWID_UMC,2019,4.786087,95.21391
+Upper-middle-income countries,OWID_UMC,2020,4.6795197,95.32048
+Upper-middle-income countries,OWID_UMC,2021,4.6469193,95.35308
+Upper-middle-income countries,OWID_UMC,2022,4.504631,95.49537
+Upper-middle-income countries,OWID_UMC,2023,4.380478,95.61952
+Uruguay,URY,1996,3.0,97.0
+Uruguay,URY,2006,2.0,98.0
+Uruguay,URY,2007,2.0,98.0
+Uruguay,URY,2008,2.0,98.0
+Uruguay,URY,2009,2.0,98.0
+Uruguay,URY,2010,2.0,98.0
+Uruguay,URY,2011,2.0,98.0
+Uruguay,URY,2012,2.0,98.0
+Uruguay,URY,2013,2.0,98.0
+Uruguay,URY,2014,2.0,98.0
+Uruguay,URY,2015,1.0,99.0
+Uruguay,URY,2016,1.0,99.0
+Uruguay,URY,2017,1.0,99.0
+Uruguay,URY,2018,1.0,99.0
+Uruguay,URY,2019,1.0,99.0
+Uruguay,URY,2022,1.0,99.0
+Uzbekistan,UZB,2000,1.0,99.0
+Uzbekistan,UZB,2013,0.0,100.0
+Uzbekistan,UZB,2014,0.0,100.0
+Uzbekistan,UZB,2015,0.0,100.0
+Uzbekistan,UZB,2016,0.0,100.0
+Uzbekistan,UZB,2018,0.0,100.0
+Uzbekistan,UZB,2019,0.0,100.0
+Uzbekistan,UZB,2021,0.0,100.0
+Uzbekistan,UZB,2022,0.0,100.0
+Vanuatu,VUT,1999,26.0,74.0
+Vanuatu,VUT,2023,12.0396805,87.96032
+Venezuela,VEN,1990,10.0,90.0
+Venezuela,VEN,2001,7.0,93.0
+Venezuela,VEN,2007,5.0,95.0
+Venezuela,VEN,2009,4.0,96.0
+Venezuela,VEN,2011,5.0,95.0
+Venezuela,VEN,2015,3.0,97.0
+Venezuela,VEN,2016,3.0,97.0
+Vietnam,VNM,1999,10.0,90.0
+Vietnam,VNM,2000,10.0,90.0
+Vietnam,VNM,2009,6.0,94.0
+Vietnam,VNM,2019,4.0,96.0
+Vietnam,VNM,2022,4.0,96.0
+World,OWID_WRL,1990,25.09298,74.90702
+World,OWID_WRL,1991,24.713493,75.28651
+World,OWID_WRL,1992,24.30568,75.69432
+World,OWID_WRL,1993,23.897552,76.10245
+World,OWID_WRL,1994,23.498528,76.50147
+World,OWID_WRL,1995,23.08815,76.91185
+World,OWID_WRL,1996,22.703682,77.29632
+World,OWID_WRL,1997,20.711563,79.28844
+World,OWID_WRL,1998,19.531303,80.4687
+World,OWID_WRL,1999,19.194,80.806
+World,OWID_WRL,2000,19.020767,80.97923
+World,OWID_WRL,2001,18.71399,81.28601
+World,OWID_WRL,2002,18.35981,81.64019
+World,OWID_WRL,2003,17.885712,82.11429
+World,OWID_WRL,2004,17.55272,82.44728
+World,OWID_WRL,2005,17.545242,82.45476
+World,OWID_WRL,2006,17.574707,82.42529
+World,OWID_WRL,2007,16.988152,83.01185
+World,OWID_WRL,2008,16.614449,83.38555
+World,OWID_WRL,2009,16.391289,83.60871
+World,OWID_WRL,2010,15.772797,84.2272
+World,OWID_WRL,2011,15.58918,84.41082
+World,OWID_WRL,2012,15.398582,84.60142
+World,OWID_WRL,2013,15.09687,84.90313
+World,OWID_WRL,2014,14.713577,85.28642
+World,OWID_WRL,2015,14.321091,85.67891
+World,OWID_WRL,2016,13.999863,86.00014
+World,OWID_WRL,2017,13.822968,86.17703
+World,OWID_WRL,2018,13.562492,86.43751
+World,OWID_WRL,2019,13.452057,86.54794
+World,OWID_WRL,2020,13.252518,86.74748
+World,OWID_WRL,2021,13.072456,86.92754
+World,OWID_WRL,2022,12.844643,87.15536
+World,OWID_WRL,2023,12.643967,87.35603
+Yemen,YEM,1994,63.0,37.0
+Zambia,ZMB,1990,35.0,65.0
+Zambia,ZMB,1999,32.0,68.0
+Zambia,ZMB,2002,31.0,69.0
+Zambia,ZMB,2010,17.0,83.0
+Zambia,ZMB,2018,28.867699,71.1323
+Zimbabwe,ZWE,1992,16.0,84.0
+Zimbabwe,ZWE,2019,6.7724533,93.22755
